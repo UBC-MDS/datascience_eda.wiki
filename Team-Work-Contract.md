@@ -4,8 +4,9 @@
 * Make our lives easier?
 
 # Communication
-* Slack group
-* Meeting as needed
+* GitHub issues
+* Slack group for short, simple messages
+* Meetings: a required meeting at the beginning of the week to review the new milestone objectives, other meetings as needed for complicated discussions
 
 Member |Availability
 -------|------------
@@ -15,7 +16,12 @@ Aditya|
 Charles|
 
 # Task collaboration
-* Forking
+* follow the [GitHub Flow workflow](https://guides.github.com/introduction/flow/). In particular, once the repositories are set up, each team member will
+  * create a branch
+  * work on the function you are responsible for in this branch
+  * add commits
+  * open a pull request
+  * wait for the code review and feedback from another team member, and once you have addressed the feedback from the other team member(s), one of them will merge your pull request
 * Tasks are tracked as Github issues
 * Task assignment by volunteering
 * Changes are made in person repo -> Create a pull request once ready to merge -> Reviewed and merged by another member
