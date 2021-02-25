@@ -11,7 +11,7 @@
 Member |Availability
 -------|------------
 Mai|9:00-18:00, 21:00-22:00 GMT+7 (18:00-03:00, 6:00-7:00 PST)
-Rahul|
+Rahul|10:30 - 22:30 GMT + 5:30 (21:00 - 09:00 PST)
 Aditya|
 Charles|21:30-9:30 PST
 
