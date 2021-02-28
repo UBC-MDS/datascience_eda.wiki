@@ -24,7 +24,6 @@ Charles|11:00 - 23:00 GMT + 5:30 (21:30 - 9:30 PST)
   * wait for the code review and feedback from another team member, and once you have addressed the feedback from the other team member(s), one of them will merge your pull request
 * Tasks are tracked as Github issues
 * Task assignment by volunteering
-* Changes are made in person repo -> Create a pull request once ready to merge -> Reviewed and merged by another member
 * Code freeze by midnight GMT+7 Saturday so that we have time for final review and release on Sunday
 
 # Project Coordinator
