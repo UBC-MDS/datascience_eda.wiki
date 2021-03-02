@@ -7,7 +7,7 @@ Aditya, Charles, Mai, Rahul
 ## Agenda
 | ID 	| Item                                               	|
 |----	|----------------------------------------------------	|
-| 1  	| Discuss the milestone 2 requirements and expectations for the Python package functions          	|
+| 1  	| Discuss the [milestone 2](https://pages.github.ubc.ca/MDS-2020-21/DSCI_524_collab-sw-dev_students/materials/assignments/milestone2.html#) requirements and expectations for the Python package functions          	|
 | 2  	| Assign Tasks related to Python package functions to team members                           	| 
 | 3  	| Decide on the delivery time                          	| 
 
