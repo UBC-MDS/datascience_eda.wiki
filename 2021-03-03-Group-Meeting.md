@@ -15,7 +15,7 @@ Aditya, Charles, Mai, Rahul
 
 | ID 	| Assignee 	| Tasks                                                                                                                                                   	| Delivery Time            	|
 |----	|----------	|---------------------------------------------------------------------------------------------------------------------------------------------------------	|--------------------------	|
-| 1  	|  	| Function `explore_clustering`:</li> <li> Write test cases and code iteratively</li> <li> Exception handling</li> <li> Planning and organizing your work	|  	|
-| 2  	|      	| Function `explore_text_columns`:</li> <li> Write test cases and code iteratively</li> <li> Exception handling</li> <li> Planning and organizing your work                                    	|  	|
-| 3  	|  	| Function `explore_numeric_columns`:</li> <li> Write test cases and code iteratively</li> <li> Exception handling</li> <li> Planning and organizing your work                                                               	|  	|
-| 4  	|  	| Function `explore_categorical_columns`:</li> <li> Write test cases and code iteratively</li> <li> Exception handling</li> <li> Planning and organizing your work                                                               	|  	|
+| 1  	|  Mai	| Function `explore_clustering`:</li> <li> Write test cases and code iteratively</li> <li> Exception handling</li> <li> Planning and organizing your work	|  March 5, 2021 00:00 (PST)	|
+| 2  	|  Charles    	| Function `explore_text_columns`:</li> <li> Write test cases and code iteratively</li> <li> Exception handling</li> <li> Planning and organizing your work                                    	|  March 5, 2021 00:00 (PST)	|
+| 3  	|  Rahul	| Function `explore_numeric_columns`:</li> <li> Write test cases and code iteratively</li> <li> Exception handling</li> <li> Planning and organizing your work                                                               	|  March 5, 2021 00:00 (PST)	|
+| 4  	|  Aditya	| Function `explore_categorical_columns`:</li> <li> Write test cases and code iteratively</li> <li> Exception handling</li> <li> Planning and organizing your work                                                               	|  March 5, 2021 00:00 (PST)	|
